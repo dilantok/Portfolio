@@ -529,6 +529,32 @@ a {
   box-shadow: 0 3px 0 rgba(238, 139, 188, 0.25);
 }
 
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 14px;
+  min-height: 32px;
+  padding: 6px 12px;
+  border: 2px solid rgba(255, 255, 255, 0.82);
+  border-radius: 999px;
+  color: #5d4151;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.8rem;
+  font-weight: 1000;
+  text-decoration: none;
+  background: rgba(255, 240, 249, 0.82);
+  box-shadow: 0 5px 0 rgba(238, 139, 188, 0.34);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.project-link:hover,
+.project-link:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 0 rgba(238, 139, 188, 0.34), 0 0 16px rgba(255, 255, 255, 0.78);
+  outline: none;
+}
+
 .contact-links {
   justify-content: center;
   max-width: none;
