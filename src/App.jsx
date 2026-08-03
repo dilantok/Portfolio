@@ -18,6 +18,14 @@ const projects = [
     meta: "ESP32, SH1106 OLED, Bluetooth, C/C++",
     text: "A small embedded study buddy built with an ESP32 and OLED display. I designed the menu navigation, button input, Pomodoro-style timer, Bluetooth timer control, and a playful fortune-telling mode for exam questions.",
     skills: ["Embedded C/C++", "Hardware prototyping", "Menu logic"],
+    link: "https://github.com/dilantok/Study-Companion-Pomodoro-Timer",
+  },
+  {
+    title: "Arduino Radar",
+    meta: "Arduino, ultrasonic sensor, servo motor",
+    text: "A hardware project that uses an Arduino with an ultrasonic sensor and servo motor to scan the surrounding area like a small radar system. I worked on connecting the sensor and servo, reading distance data, and understanding how hardware input can be turned into a visual interactive project.",
+    skills: ["Arduino", "Sensor input", "Servo control"],
+    link: "https://github.com/dilantok/Arduino-Radar-",
   },
   {
     title: "Digital Cluedo Game",
@@ -36,13 +44,6 @@ const projects = [
     meta: "Raspberry Pi 3B+, hardware project",
     text: "A custom cyberdeck project I recently started to learn more about Raspberry Pi and portable hardware builds. So far, I have been getting comfortable with the Linux interface, learning how to write and run code on the Raspberry Pi, and setting up the display for the cyberdeck.",
     skills: ["Linux basics", "Raspberry Pi coding", "Display setup"],
-  },
-  {
-    title: "Arduino Radar",
-    meta: "Arduino, ultrasonic sensor, servo motor",
-    text: "A hardware project that uses an Arduino with an ultrasonic sensor and servo motor to scan the surrounding area like a small radar system. I worked on connecting the sensor and servo, reading distance data, and understanding how hardware input can be turned into a visual interactive project.",
-    skills: ["Arduino", "Sensor input", "Servo control"],
-    link: "https://github.com/dilantok/Arduino-Radar-",
   },
 ];
 
