@@ -37,6 +37,13 @@ const projects = [
     text: "A custom cyberdeck project I recently started to learn more about Raspberry Pi and portable hardware builds. So far, I have been getting comfortable with the Linux interface, learning how to write and run code on the Raspberry Pi, and setting up the display for the cyberdeck.",
     skills: ["Linux basics", "Raspberry Pi coding", "Display setup"],
   },
+  {
+    title: "Arduino Radar",
+    meta: "Arduino, ultrasonic sensor, servo motor",
+    text: "A hardware project that uses an Arduino with an ultrasonic sensor and servo motor to scan the surrounding area like a small radar system. I worked on connecting the sensor and servo, reading distance data, and understanding how hardware input can be turned into a visual interactive project.",
+    skills: ["Arduino", "Sensor input", "Servo control"],
+    link: "https://github.com/dilantok/Arduino-Radar-",
+  },
 ];
 
 const App = () => {
@@ -99,6 +106,11 @@ const App = () => {
                 <span key={skill}>{skill}</span>
               ))}
             </div>
+            {project.link && (
+              <a className="project-link" href={project.link} target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+            )}
           </article>
         ))}
       </div>
@@ -150,7 +162,6 @@ const App = () => {
             Lately, I've also been learning the fundamentals of AI and studying new languages. Right now, I'm focusing on
             Italian and Japanese.
           </p>
-
         </section>
 
         <section className="y2k-card wide-card">
