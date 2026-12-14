@@ -159,7 +159,7 @@ const App = () => {
 
       <section className="content-stack">
         <section className="y2k-card wide-card" id="summary">
-          <h2>Summary</h2>
+          <h2>About Me!</h2>
           <p>
             Hi, I'm Dilan, a final-year Computer Science and Artificial Intelligence student at the University of Sussex. I enjoy building things that connect software with the physical world, especially in embedded systems, robotics, and machine learning.
           </p>
@@ -258,7 +258,7 @@ const App = () => {
 
         <div className="browser-page">
           <header className="site-header">
-            <h1>{activeTab === "Projects" ? "Projects" : "Dilan's Portfolio"}</h1>
+            <h1>{activeTab === "Projects" ? "Projects" : " ✨ Welcome! ✨ "}</h1>
           </header>
 
           {activeTab === "Projects" ? renderProjects() : renderHome()}
