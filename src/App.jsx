@@ -9,10 +9,22 @@ const links = [
   { label: "Pixilart", href: "https://www.pixilart.com/ddln" },
 ];
 
-const skills = ["Python", "C++", "Java", "SQL", "Arduino", "ESP32", "Unity", "Git", "Pixel Art"];
 const tabs = ["About Me", "Projects"];
 
 const projects = [
+  {
+    title: "ATLAS Heavy Neutral Lepton Research",
+    meta: "Final-year research, CERN ATLAS, particle physics, machine learning",
+    text: "For my final-year project at the University of Sussex, I am working with the ATLAS HNL analysis team on Run 3 data. I am learning the existing analysis pipeline and developing a machine learning approach to support the search for heavy neutral leptons.",
+    skills: ["Python", "Machine learning", "Research collaboration"],
+  },
+  {
+    title: "Altean",
+    meta: "Raspberry Pi 3B+, ESP32, Python, Pygame",
+    text: "A portable astronomy and study companion I am building with a 3.5-inch touchscreen and ESP32 button controller. It combines a sky map for Düzce, a Pomodoro timer, and a local music player in a space-themed interface.",
+    skills: ["Embedded systems", "Raspberry Pi", "ESP32 integration"],
+    link: "https://github.com/dilantok/Altean",
+  },
   {
     title: "Study Companion Robot",
     meta: "ESP32, SH1106 OLED, Bluetooth, C/C++",
@@ -38,12 +50,6 @@ const projects = [
     meta: "Hult Prize, sustainability, team lead",
     text: "An algae-based textile sustainability project focused on reducing textile waste through alternative materials. I co-founded and led the team, helped refine the pitch and business case, won the Ankara University round, and I am proud that we were selected among the top 6 teams at the Hult Prize Dubai Summit.",
     skills: ["Pitching", "Research", "Leadership"],
-  },
-  {
-    title: "Raspberry Pi Cyberdeck",
-    meta: "Raspberry Pi 3B+, hardware project",
-    text: "A custom cyberdeck project I recently started to learn more about Raspberry Pi and portable hardware builds. So far, I have been getting comfortable with the Linux interface, learning how to write and run code on the Raspberry Pi, and setting up the display for the cyberdeck.",
-    skills: ["Linux basics", "Raspberry Pi coding", "Display setup"],
   },
 ];
 
@@ -136,17 +142,17 @@ const App = () => {
           <p>
             <span className="skill-label">Programming:</span>
             <br />
-            Python, C++, Java, SQL
+            Python, C/C++, Java, SQL
           </p>
           <p>
             <span className="skill-label">Embedded:</span>
             <br />
-            Arduino, ESP32, OLED Displays
+            ESP32, Raspberry Pi, Arduino, OLED
           </p>
           <p>
             <span className="skill-label">Tools:</span>
             <br />
-            Unity, Git
+            Git, Linux, PyTorch, scikit-learn
           </p>
         </section>
       </aside>
@@ -155,22 +161,17 @@ const App = () => {
         <section className="y2k-card wide-card" id="summary">
           <h2>Summary</h2>
           <p>
-            Hi, I'm Dilan. I live and study in the UK, and I love building and creating things. Whether it's sketching,
-            working with hardware, or exploring new technologies, I enjoy learning by making. I'm always curious and like
-            taking on projects that help me develop new skills.
+            Hi, I'm Dilan, a final-year Computer Science and Artificial Intelligence student at the University of Sussex. I enjoy building things that connect software with the physical world, especially in embedded systems, robotics, and machine learning.
           </p>
           <p>
-            Lately, I've also been learning the fundamentals of AI and studying new languages. Right now, I'm focusing on
-            Italian and Japanese.
+            My final-year research is with the CERN ATLAS HNL analysis team. Alongside it, I am building Altean, a Raspberry Pi and ESP32 astronomy and study companion.
           </p>
         </section>
 
         <section className="y2k-card wide-card">
           <h2>Currently</h2>
           <p>
-            I recently started building a cyberdeck to learn more about the Raspberry Pi. It began as a way to explore
-            the hardware, but honestly, I also wanted an excuse to build one because I think they're incredibly cool. It's
-            been a fun project that's taught me a lot so far.
+            I am working on my final-year ATLAS research and exploring how machine learning can fit into an existing particle physics analysis. I am also developing Altean on Raspberry Pi, bringing together a sky map, a study timer, music, and physical ESP32 controls.
           </p>
         </section>
       </section>
@@ -194,13 +195,13 @@ const App = () => {
           <img className="status-emoji" src={`${BASE}status-girl.png`} alt="" aria-hidden="true" />
           <h2>Status</h2>
           <p>
-            <span className="skill-label">Mode:</span> I am learning, building, and sketching my way through new ideas.
+            <span className="skill-label">Mode:</span> Final year at Sussex; researching and building.
           </p>
           <p>
-            <span className="skill-label">Focus:</span> Right now I am especially interested in AI foundations and embedded systems.
+            <span className="skill-label">Focus:</span> Machine learning for ATLAS and hands-on embedded systems.
           </p>
           <p>
-            <span className="skill-label">Next:</span> I want to keep improving my cyberdeck and document the process as I go.
+            <span className="skill-label">Next:</span> Develop Altean further and deepen my robotics and ML skills.
           </p>
         </section>
       </aside>
