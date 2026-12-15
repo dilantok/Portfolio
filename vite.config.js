@@ -16,6 +16,6 @@ export default defineConfig({
 
   ],
 
-  base: '/Portfolio/',
+  base: process.env.GH_PAGES ? '/Portfolio/' : '/',
 
 })
